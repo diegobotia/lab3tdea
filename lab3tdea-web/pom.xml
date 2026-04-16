@@ -21,6 +21,12 @@
     
     <dependencies>
         <dependency>
+            <groupId>com.tdea</groupId>
+            <artifactId>lab3tdea-ejb</artifactId>
+            <version>1.0-SNAPSHOT</version>
+            <scope>provided</scope>
+        </dependency>
+        <dependency>
             <groupId>javax</groupId>
             <artifactId>javaee-web-api</artifactId>
             <version>7.0</version>
@@ -49,7 +55,7 @@
 <dependency>
     <groupId>org.primefaces</groupId>
     <artifactId>primefaces</artifactId>
-    <version>5.0</version>
+    <version>6.1</version>
 </dependency>
 
 <dependency>
